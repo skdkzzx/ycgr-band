@@ -72,6 +72,9 @@
     }
   },
   "ext": {
+    "nsfw": {
+      "reason": "封面含血腥恐怖画面"
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
