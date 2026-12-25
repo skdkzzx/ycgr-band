@@ -36,39 +36,39 @@
   ],
   "downloads": {
     "xmb9": {
-      "version": "1.0.41",
+      "version": "1.0.45",
       "file_name": "downloads/YCGR-Band9.face",
-      "versionCode": 65577
+      "versionCode": 65581
     },
     "xmb10": {
-      "version": "1.0.41",
+      "version": "1.0.45",
       "file_name": "downloads/YCGR-Band10.face",
-      "versionCode": 65577
+      "versionCode": 65581
     },
     "xmb9p": {
-      "version": "1.0.41",
+      "version": "1.0.45",
       "file_name": "downloads/YCGR-Band9Pro.face",
-      "versionCode": 65577
+      "versionCode": 65581
     },
     "xmb10p": {
-      "version": "1.0.41",
+      "version": "1.0.45",
       "file_name": "downloads/YCGR-Band10Pro.face",
-      "versionCode": 65577
+      "versionCode": 65581
     },
     "xmb10nfc": {
-      "version": "1.0.41",
+      "version": "1.0.45",
       "file_name": "downloads/YCGR-Band10.face",
-      "versionCode": 65577
+      "versionCode": 65581
     },
     "xmb11nfc": {
-      "version": "1.0.41",
+      "version": "1.0.45",
       "file_name": "downloads/YCGR-Band11.face",
-      "versionCode": 65577
+      "versionCode": 65581
     },
     "xmb11": {
-      "version": "1.0.41",
+      "version": "1.0.45",
       "file_name": "downloads/YCGR-Band11.face",
-      "versionCode": 65577
+      "versionCode": 65581
     }
   },
   "ext": {
